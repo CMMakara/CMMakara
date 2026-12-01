@@ -5,7 +5,7 @@
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
@@ -17,12 +17,10 @@
 const makara = {
   role      : "Junior IT Developer",
   location  : "📍 Phnom Penh, Cambodia",
-  learning  : ["React", "vue" ,"Node.js",],
-  interests : ["Web Development", "Open Source", "UI/UX", "Automation"],
+  stack     : ["PHP / Laravel", "ASP.NET MVC", "React", "Vue.js", "Node.js"],
+  interests : ["Web Development", "Backend Systems", "Open Source", "UI/UX", "Automation"],
   funFact   : "I debug with console.log and I'm proud of it 😄",
 };
-```
-
 ---
 
 <div align="center">
